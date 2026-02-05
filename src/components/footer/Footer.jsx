@@ -1,5 +1,5 @@
 import React from "react";
-import "./Footer.css";
+import "./footer.css";
 
 import logoLight from "../../assets/images/logo/logo-light.svg";
 import twitter from "../../assets/images/icons/twitter.svg";
