@@ -1,0 +1,125 @@
+/*-------------------------------------------------
+   FAQ Area CSS
+---------------------------------------------------*/
+.faq-area {
+    text-align: center;
+}
+
+.faq-area .faq-title-wrapper .title {
+    color: var(--black-color);
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.faq-area .faq-title-wrapper .title span {
+    color: var(--primary-color);
+}
+
+.faq-area .faq-wrapper {
+    margin: 40px 0 0 0;
+}
+
+.faq-area .faq-wrapper .faq-container {
+    border-radius: 12px;
+}
+
+.faq-area .faq-block.hidden {
+    display: none;
+}
+
+.faq-area .faq-block {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 4px 16px,
+    rgba(17, 17, 26, 0.05) 0px 8px 32px;
+}
+
+.faq-area .faq-block:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.faq-area .faq-block:first-child .faq-content {
+    display: block;
+    text-align: left;
+    background-color: var(--white-color);
+    border-radius: 0 0 10px 10px;
+    padding: 20px 20px 10px 20px;
+}
+
+.faq-area .faq-block:last-child {
+    margin-bottom: 0;
+}
+
+.faq-area h4.faq-title {
+    font-size: 20px;
+    font-family: "GilroyMedium";
+    margin-bottom: 0;
+    color: var(--black-color);
+    letter-spacing: 0;
+    position: relative;
+    line-height: 24px;
+    padding: 15px 20px;
+    border-radius: 4px 4px 0 0;
+    cursor: pointer;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    gap: 20px;
+    text-align: left;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    font-family: "GilroyMedium" !important;
+    transition: 0.5s ease all;
+}
+
+.faq-area h4.faq-title.active {
+    color: var(--white-color);
+    padding: 15px 20px;
+    background-color: var(--primary-color);
+}
+
+.faq-area h4.faq-title::after {
+    content: "\f067";
+    font-family: "Font Awesome 5 Pro";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding-top: 3px;
+    border-radius: 18px;
+    font-size: 18px;
+    color: var(--black-color);
+    font-weight: 400;
+    margin-left: 0;
+    transition: transform 0.3s ease;
+}
+
+.faq-area h4.faq-title.active::after {
+    content: "\f068";
+    color: var(--white-color);
+}
+
+.faq-area .faq-content {
+    border-top: 0;
+    display: none;
+    text-align: left;
+    background-color: var(--white-color);
+    border-radius: 0 0 10px 10px;
+    padding: 20px 20px 10px 20px;
+}
+
+.faq-area .faq-content p {
+    font-size: 16px;
+    font-family: "GilroyMedium";
+    color: var(--black-color);
+    letter-spacing: 0.3px;
+    position: relative;
+    line-height: 26px;
+}

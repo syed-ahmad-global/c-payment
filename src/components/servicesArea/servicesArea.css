@@ -1,0 +1,136 @@
+/*-------------------------------------------------
+   Services Area CSS
+---------------------------------------------------*/
+.services-area {
+    position: relative !important;
+}
+
+.services-area .element {
+    position: absolute !important;
+    top: 0 !important;
+}
+
+.services-area .section-wrapper {
+    position: relative !important;
+    z-index: 3 !important;
+}
+
+.services-area .section-title-wrapper .title {
+    color: var(--black-color) !important;
+    font-size: 60px !important;
+    font-weight: bold !important;
+}
+
+.services-area .section-title-wrapper .title span {
+    color: var(--primary-color) !important;
+}
+
+.services-area .section-title-wrapper .stitle {
+    color: var(--black-color) !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+}
+
+/*  Services FAQ Page Wrapper CSS */
+.services-area .services-faq-wrapper {
+    margin: 30px 0 !important;
+}
+
+.services-area .services-faq-wrapper .services-faq-container {
+    border-radius: 12px !important;
+}
+
+.services-area .services-faq-block {
+    width: 100% !important;
+    margin-bottom: 20px !important;
+}
+
+.services-area .services-faq-block:last-child {
+    border-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.services-area .services-faq-block:first-child .services-faq-content {
+    display: block !important;
+    background-color: var(--white-color) !important;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 4px 16px,
+    rgba(17, 17, 26, 0.05) 0px 8px 32px !important;
+    border-radius: 0 0 4px 4px !important;
+    padding: 20px 20px 10px 20px !important;
+}
+
+.services-area .services-faq-block:last-child {
+    margin-bottom: 0 !important;
+}
+
+.services-area h4.services-faq-title {
+    font-family: "GilroyRegular", Arial, sans-serif !important;
+    font-size: 20px !important;
+    font-weight: bold !important;
+    margin-bottom: 0 !important;
+    color: var(--black-color) !important;
+    letter-spacing: 0 !important;
+    position: relative !important;
+    line-height: 17px !important;
+    padding: 0 20px !important;
+    border-radius: 4px 4px 0 0 !important;
+    cursor: pointer !important;
+    display: -webkit-box !important;
+    display: -ms-flexbox !important;
+    display: flex !important;
+    gap: 20px !important;
+    -webkit-box-align: center !important;
+    -ms-flex-align: center !important;
+    align-items: center !important;
+    -webkit-box-pack: justify !important;
+    -ms-flex-pack: justify !important;
+    justify-content: space-between !important;
+    transition: 0.5s ease all !important;
+}
+
+.services-area h4.services-faq-title.active {
+    color: var(--white-color) !important;
+    padding: 15px 20px !important;
+    background-color: #1c376c !important;
+}
+
+.services-area h4.services-faq-title::after {
+    content: "\f078" !important;
+    font-family: "Font Awesome 5 Pro" !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    padding-top: 3px !important;
+    border-radius: 18px !important;
+    font-size: 18px !important;
+    color: var(--black-color) !important;
+    font-weight: 400 !important;
+    margin-left: 0 !important;
+    transition: transform 0.3s ease !important;
+}
+
+.services-area h4.services-faq-title.active::after {
+    content: "\f077" !important;
+    color: var(--white-color) !important;
+}
+
+.services-area .services-faq-content {
+    border-top: 0 !important;
+    display: none !important;
+    background-color: var(--white-color) !important;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 4px 16px,
+    rgba(17, 17, 26, 0.05) 0px 8px 32px !important;
+    border-radius: 0 0 4px 4px !important;
+    padding: 20px 20px 10px 20px !important;
+}
+
+.services-area .services-faq-content p {
+    font-size: 16px !important;
+    font-family: "GilroyMedium";
+    color: #4f4f4f !important;
+    letter-spacing: 0.3px !important;
+    position: relative !important;
+    line-height: 26px !important;
+}

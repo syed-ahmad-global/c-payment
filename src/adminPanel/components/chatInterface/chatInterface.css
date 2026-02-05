@@ -1,0 +1,27 @@
+
+.chat-container {
+    display: block !important;
+}
+
+.chat-header h5 {
+    color: #f1f4f7 !important;
+}
+
+
+.chat-footer {
+    position: relative;
+    padding: 1rem !important;
+    border-radius: 0 0 16px 16px;
+    background: #fff;
+    border-top: 1px solid #e9ecef;
+}
+
+.chat-footer .form-control {
+    position: relative;
+    color: #ff7f5d;
+    background: #F2F2F2 !important;
+    font-size: 14px !important;
+    padding: 1rem 1.3rem !important;
+    border: 0 !important;
+    border-radius: 16px !important;
+}

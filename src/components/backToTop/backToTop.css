@@ -1,0 +1,33 @@
+.back-to-top.show {
+  bottom: 40px;
+  right: 40px;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: -40px;
+  right: 40px;
+  display: block;
+  width: 45px;
+  height: 45px;
+  line-height: 46px;
+  background: var(--primary-color);
+  color: var(--white-color);
+  font-size: medium;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 6px;
+  opacity: 0;
+  transform: scale(0.3);
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 9;
+  transition: all 0.3s;
+}
+
+.back-to-top.show:hover {
+  color: var(--white-color);
+  bottom: 45px;
+  opacity: 1;
+}

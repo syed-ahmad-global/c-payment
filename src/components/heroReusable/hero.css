@@ -1,0 +1,97 @@
+/*-------------------------------------------------
+   Breadcrumb Area CSS
+---------------------------------------------------*/
+.breadcrumb-area .breadcrumb-content-area {
+    position: relative;
+    overflow: hidden;
+    background-image: url(../../assets/images/bg/header.png);
+    background-size: cover;
+}
+
+.breadcrumb-area .section-img {
+    display: flex;
+    justify-content: end;
+}
+
+.breadcrumb-area.style-2 .breadcrumb-content-area {
+    position: relative;
+    overflow: hidden;
+    height: 350px;
+    background-image: url(../../assets/images/bg/header.png);
+    background-size: cover;
+}
+
+.breadcrumb-area .bg-img {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.breadcrumb-area .section-title-wrapper .title {
+    font-family:GilroyExtraBold !important;
+    color: var(--white-color);
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.breadcrumb-area .section-title-wrapper .title span {
+    color: var(--info-color);
+}
+
+.breadcrumb-area .section-title-wrapper .stitle {
+    color: #f2f2f2;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 40px;
+}
+
+.breadcrumb-area .breadcrumb {
+    padding: 50px 0 0 0;
+}
+
+.breadcrumb-list {
+    text-align: left;
+}
+
+.breadcrumb-list li {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.02rem;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+
+.breadcrumb-list li a {
+    position: relative;
+    color: var(--white-color);
+}
+
+.breadcrumb-list li.active {
+    color: var(--white-color);
+    font-weight: bold;
+}
+
+.breadcrumb-list .breadcrumb-item.active::before {
+    color: var(--white-color);
+}
+
+.breadcrumb-item {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+
+.breadcrumb-item + .breadcrumb-item {
+    color: var(--white-color);
+    padding-left: 7px;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    display: inline-block;
+    padding-right: 7px;
+    color: var(--white-color);
+    content: "\2f";
+    font-family: "Font Awesome 5 Pro";
+    font-size: 15px;
+}

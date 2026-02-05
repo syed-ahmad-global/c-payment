@@ -1,0 +1,43 @@
+.chatToggler {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    background: #519cd9;
+    color: var(--white-color);
+    font-size: medium;
+    border-radius: 15px;
+    transform: scale(1);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 9;
+    transition: all 0.3s ease;
+}
+
+.chatToggler:hover {
+    background: #4586b9;
+    bottom: 45px;
+    transform: scale(1.05);
+}
+
+.chatToggler__logo {
+    width: 40px;
+    height: 40px;
+}
+
+@media (max-width: 768px) {
+    .chatToggler {
+        width: 50px;
+        height: 50px;
+        bottom: 30px;
+        right: 30px;
+    }
+
+    .chatToggler__logo {
+        width: 30px;
+        height: 30px;
+    }
+}

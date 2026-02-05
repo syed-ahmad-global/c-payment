@@ -1,0 +1,184 @@
+/*-------------------------------------------------
+   Contact Us Area CSS
+---------------------------------------------------*/
+.contact-area {
+    background-color: #f8f8f8 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+.contact-area .contact-info h2 {
+    font-size: 48px !important;
+    font-weight: 800 !important;
+    color: var(--black-color) !important;
+    margin-bottom: 20px !important;
+}
+
+.contact-area .contact-info p {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    color: #787878 !important;
+    margin-bottom: 20px !important;
+}
+
+.contact-area .contact-details {
+    margin: 50px 0 !important;
+}
+
+.contact-area .contact-details p {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: var(--black-color) !important;
+    margin-bottom: 0px !important;
+}
+
+.contact-area .contact-details a {
+    color: var(--black-color) !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+}
+
+.contact-area .social-links p {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: var(--black-color) !important;
+    margin-bottom: 0px !important;
+}
+
+.contact-area .social-links ul {
+    list-style: none !important;
+    padding: 0 !important;
+    display: flex !important;
+    gap: 15px !important;
+    margin-top: 15px !important;
+}
+
+.contact-area .social-links ul li a img {
+    width: 24px !important;
+    height: 24px !important;
+}
+
+.cursor-not-allowed {
+    cursor: not-allowed !important;
+    opacity: 0.7 !important;
+    pointer-events: none !important;
+}
+
+/* Form Styles */
+.contact-form form {
+    max-width: 500px !important;
+    margin-left: auto !important;
+    background-color: var(--white-color) !important;
+    padding: 40px !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) !important;
+}
+
+.contact-form h2 {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: var(--black-color) !important;
+    margin-bottom: 20px !important;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px !important;
+}
+
+.contact-form label {
+    display: block !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #a1a1a1 !important;
+    margin-bottom: 8px !important;
+}
+
+.contact-form input {
+    height: 54px !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: var(--black-color) !important;
+    box-shadow: none !important;
+    border: 1px solid #a1a1a1 !important;
+    border-radius: 8px !important;
+}
+
+.contact-form textarea {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    color: var(--black-color) !important;
+    box-shadow: none !important;
+    border: 1px solid #a1a1a1 !important;
+    border-radius: 8px !important;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border: 1px solid var(--primary-color) !important;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #b5b5b5 !important;
+}
+
+.dropzone {
+    border: 1px dashed #a1a1a1 !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+    text-align: center !important;
+    font-size: 14px !important;
+    color: #787878 !important;
+    position: relative !important;
+}
+
+.dropzone label {
+    display: inline-block !important;
+    cursor: pointer !important;
+}
+
+.dropzone label a {
+    color: var(--primary-color) !important;
+    text-decoration: none !important;
+}
+
+.dropzone label .upload-icon {
+    font-size: 24px !important;
+    color: var(--primary-color) !important;
+    margin-bottom: 10px !important;
+    display: block !important;
+}
+
+.dropzone .preview-container {
+    position: relative !important;
+    display: inline-block !important;
+    width: 100% !important;
+}
+
+.preview-container #preview {
+    width: 100% !important;
+    border-radius: 8px !important;
+    object-fit: cover !important;
+}
+
+.preview-container .cancel-icon {
+    position: absolute !important;
+    top: -6px !important;
+    right: -6px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 24px !important;
+    height: 24px !important;
+    background-color: var(--white-color) !important;
+    color: black !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    font-weight: bold !important;
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.5) !important;
+}
+
+.preview-container .cancel-icon:hover {
+    color: var(--primary-color) !important;
+}
+

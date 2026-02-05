@@ -1,0 +1,39 @@
+/*-------------------------------------------------
+   Header Area CSS
+---------------------------------------------------*/
+.header-container {
+    background-image: url(../../assets/images/bg/header_2.png);
+    background-size: cover;
+    padding: 30px 30px;
+    border-radius: 8px;
+}
+
+.header-container .header-container-logo .logo {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    margin-left: auto;
+    margin-bottom: 30px;
+}
+
+.header-container .header-container-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.header-container-content .header-title {
+    color: var(--primary-color);
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.header-container-content .header-text {
+    color: var(--primary-color);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}

@@ -1,0 +1,43 @@
+/*-------------------------------------------------
+   Crypto PaymentPage Area CSS
+---------------------------------------------------*/
+.crypto-payment-area .crypto-payment-area-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 32px;
+    padding: 40px;
+    background: #10244a;
+}
+
+.crypto-payment-area .section-title-wrapper {
+    text-align: center;
+}
+
+.crypto-payment-area .section-title-wrapper .title {
+    color: var(--white-color);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.crypto-payment-area .section-title-wrapper .title span {
+    color: var(--info-color);
+}
+
+.crypto-payment-area .section-title-wrapper .stitle {
+    color: var(--white-color);
+    font-size: 18px;
+    font-family: "GilroyMedium";
+    margin: 30px 0;
+}
+
+.crypto-payment-area .element .element_4 {
+    position: absolute;
+    top: -136px;
+    left: -167px;
+}
+
+.crypto-payment-area .element .element_5 {
+    position: absolute;
+    bottom: -136px;
+    right: -103px;
+}

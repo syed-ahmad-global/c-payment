@@ -1,0 +1,21 @@
+/*-------------------------------------------------
+   Card Area CSS
+---------------------------------------------------*/
+.card-area .card {
+    height: 100%;
+    border: 0;
+    background-color: var(--white-color);
+}
+
+.card-area .card .card-body .card-title {
+    color: #3b3b3b;
+    font-size: 26px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.card-area .card .card-body .card-text {
+    color: #3b3b3b;
+    font-size: 16px;
+    font-family: "GilroyMedium" !important;
+}

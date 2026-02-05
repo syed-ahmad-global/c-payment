@@ -1,0 +1,45 @@
+/*-------------------------------------------------
+   InvoicePage Area CSS
+---------------------------------------------------*/
+.invoice-area {
+    position: relative;
+    overflow: hidden;
+}
+
+.invoice-area .invoice-title-wrapper .title {
+    font-family:GilroyExtraBold !important;
+    color: var(--black-color);
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.invoice-area .invoice-title-wrapper .title span {
+    color: var(--primary-color);
+}
+
+.invoice-area .invoice-title-wrapper .stitle {
+    color: #3b3b3b;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.invoice-area .invoice-list-wrapper {
+    margin: 30px 0;
+}
+
+.invoice-area .invoice-list-wrapper ul li {
+    color: #3b3b3b;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 400;
+    list-style-type: none;
+    margin-bottom: 10px;
+}
+
+.invoice-area .invoice-list-wrapper ul li i {
+    color: var(--primary-color);
+    width: 22px;
+}

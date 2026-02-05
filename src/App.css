@@ -1,0 +1,123 @@
+/*=========================
+        AUTH PAGES
+===========================*/
+:root {
+    --primary-color-blue: #4285F4 !important;
+    --primary-color-text: #4066B0;;
+!important;
+    --secondary-color: #000 !important;
+    --text-color: #333 !important;
+    --error-color: #e74c3c !important;
+    --border-radius: 8px !important;
+    --btn-padding: 12px 16px !important;
+}
+
+.text-primary-custom {
+    color: var(--primary-color-text) !important;
+    font-size: .85rem !important;
+    font-family: GilroyBold !important;
+    text-decoration: none !important;
+}
+
+.auth-page-wrapper {
+    background-color: #f9f9f9 !important;
+}
+
+.card-bg-fill {
+    background-color: #fff !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+    border-radius: var(--border-radius) !important;
+    overflow: hidden !important;
+}
+
+.card-body {
+    padding: 2rem !important;
+}
+
+h5 {
+    font-size: 1.5rem !important;
+    font-weight: 600 !important;
+    color: var(--text-color) !important;
+}
+
+input.form-control {
+    height: 45px !important;
+    font-size: 1rem !important;
+    padding: 10px !important;
+    border-radius: var(--border-radius) !important;
+    border: 1px solid #ccc !important;
+    transition: border-color 0.3s ease !important;
+}
+
+input.form-control:focus {
+    border-color: var(--primary-color-blue) !important;
+    outline: none !important;
+}
+
+.is-invalid {
+    border-color: var(--error-color) !important;
+}
+
+.text-danger {
+    color: var(--error-color) !important;
+    font-size: 0.875rem !important;
+    margin-top: 5px !important;
+}
+
+.btn-google {
+    border: 1px solid var(--text-color) !important;
+    color: var(--text-color) !important;
+    background: white !important;
+}
+
+.btn-google:hover {
+    background-color: var(--primary-color-blue) !important;
+    color: white !important;
+    transform: scale(1.05) !important;
+}
+
+.btn-apple {
+    background-color: var(--secondary-color) !important;
+    color: white !important;
+}
+
+.btn-apple:hover {
+    background-color: #444 !important;
+    color: white !important;
+    transform: scale(1.05) !important;
+}
+
+.signin-other-title h5 {
+    margin-bottom: 1.5rem !important;
+    color: var(--text-color) !important;
+}
+
+/*or lines*/
+.signin-other-title {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.line {
+    flex: 1 !important;
+    border-top: 1px solid #ccc !important;
+    margin: 0 10px !important;
+}
+
+.or-text {
+    font-size: 13px !important;
+    color: #6c757d !important;
+    font-weight: bold !important;
+}
+
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1.5rem !important;
+    }
+
+    h5 {
+        font-size: 1.25rem !important;
+    }
+}

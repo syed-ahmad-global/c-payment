@@ -1,0 +1,77 @@
+/*-------------------------------------------------
+   PaymentPage Area CSS
+---------------------------------------------------*/
+.services-faq-block.active .services-faq-content {
+    display: block !important;
+}
+
+.services-faq-title.active {
+    background-color: #1c376c !important;
+    color: #fff !important;
+}
+
+.payment-area .payment-area-item {
+    border-radius: 32px !important;
+    padding: 40px !important;
+    background: var(--gradient) !important;
+}
+
+.payment-area .section-title-wrapper {
+    text-align: center !important;
+    margin-bottom: 40px !important;
+}
+
+.payment-area .section-title-wrapper .title {
+    color: var(--white-color) !important;
+    font-size: 40px !important;
+    font-weight: bold !important;
+}
+
+.payment-area .section-title-wrapper .title span {
+    color: var(--info-color) !important;
+}
+
+.payment-area .section-title-wrapper .stitle {
+    color: var(--white-color) !important;
+    font-size: 18px !important;
+    font-family: "GilroyMedium";
+}
+
+.payment-area .card {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    border: 0 !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1) !important;
+    transition: box-shadow 0.3s ease !important;
+}
+
+.payment-area .card:hover {
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15) !important;
+}
+
+.payment-area .card .card-body {
+    padding: 30px !important;
+    flex: 1 !important;
+}
+
+.payment-area .card .card-body .card-title {
+    color: #3b3b3b !important;
+    font-size: 24px !important;
+    font-weight: bold !important;
+    margin: 20px 0 !important;
+}
+
+.payment-area .card .card-body .card-text {
+    color: #3b3b3b !important;
+    font-size: 16px !important;
+    font-family: "GilroyMedium";
+}
+
+.payment-area .card .element {
+    position: absolute !important;
+    top: -50px !important;
+    right: -76px !important;
+}

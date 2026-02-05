@@ -1,0 +1,18 @@
+/*-------------------------------------------------
+   About Us Area CSS
+---------------------------------------------------*/
+.about-area .about-title-wrapper .title {
+    color: var(--black-color) !important;
+    font-size: 48px !important;
+    font-family: "GilroyBold" !important;
+    margin-bottom: 40px !important;
+}
+
+.about-area .about-title-wrapper .title span {
+    color: var(--primary-color) !important;
+}
+
+.about-area .about-content-wrapper .dec {
+    color: var(--black-color) !important;
+    font-size: 18px !important;
+}

@@ -1,0 +1,9 @@
+.connectivity-stable {
+    background-color: #e4fff2 !important;
+    color: var(--success-color) !important;
+}
+
+.connectivity-unstable {
+    background-color: #f2f2f2 !important;
+    color: #787878 !important;
+}

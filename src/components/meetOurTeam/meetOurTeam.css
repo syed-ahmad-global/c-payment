@@ -1,0 +1,86 @@
+/*-------------------------------------------------
+   Our Team Area CSS
+---------------------------------------------------*/
+.team-area .team-title-wrapper .title {
+    text-align: center !important;
+    color: var(--black-color) !important;
+    font-size: 48px !important;
+    font-family: "GilroyBold" !important;
+    margin-bottom: 40px !important;
+}
+
+.team-area .team-title-wrapper .title span {
+    color: var(--primary-color) !important;
+}
+
+.team-card {
+    height: 100% !important;
+    border: 1px solid #f1f6ff !important;
+    background-color: #f1f6ff !important;
+    border-radius: 15px !important;
+    text-align: center !important;
+    padding: 20px !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1) !important;
+}
+
+.team-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2) !important;
+}
+
+.team-card .team-img {
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: 1/1 !important;
+    object-fit: cover !important;
+    border-radius: 8px !important;
+    margin-bottom: 15px !important;
+}
+
+.team-card .card-content {
+    padding: 0 29px !important;
+}
+
+.team-card .card-body {
+    padding: 0 !important;
+}
+
+.team-card h5 {
+    font-size: 20px !important;
+    font-weight: bold !important;
+    margin: 10px 0 5px !important;
+}
+
+.team-card p {
+    font-size: 16px !important;
+    color: #646464 !important;
+    margin: 0 !important;
+}
+
+.team-card .social-icons {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    margin-top: 10px !important;
+}
+
+.social-icons .linkedin {
+    width: 28px !important;
+    height: 28px !important;
+    border-radius: 50% !important;
+    color: var(--white-color) !important;
+    background-color: #0a66c2 !important;
+    font-size: 18px !important;
+    text-decoration: none !important;
+}
+
+.social-icons .twitter {
+    width: 28px !important;
+    height: 28px !important;
+    border-radius: 50% !important;
+    color: var(--white-color) !important;
+    background-color: #000000 !important;
+    font-size: 18px !important;
+    text-decoration: none !important;
+}

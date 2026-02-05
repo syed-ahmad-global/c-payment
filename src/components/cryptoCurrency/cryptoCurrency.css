@@ -1,0 +1,577 @@
+/*-------------------------------------------------
+   Crypto Currensies Area CSS
+---------------------------------------------------*/
+.crypto-curr-area .crypto-curr-area-item {
+    border-radius: 32px !important;
+    padding: 40px !important;
+    background: var(--gradient) !important;
+}
+
+.crypto-curr-area .section-title-wrapper {
+    text-align: center !important;
+    margin: 20px 0 40px 0 !important;
+}
+
+.crypto-curr-area .section-title-wrapper .title {
+    color: var(--white-color) !important;
+    font-size: 40px !important;
+    font-weight: bold !important;
+}
+
+.crypto-curr-area .crypto-card {
+    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+}
+
+.crypto-curr-area .crypto-card:nth-child(-n + 6) {
+    border-top: 0 !important;
+}
+
+.crypto-curr-area .crypto-card:nth-last-child(-n + 6) {
+    border-bottom: 0 !important;
+}
+
+.crypto-curr-area .crypto-card.card-1 {
+    border-left: 0 !important;
+}
+
+.crypto-curr-area .crypto-card.card-6 {
+    border-right: 0 !important;
+}
+
+.crypto-curr-area .card {
+    text-align: center !important;
+    border: 0 !important;
+    background: none !important;
+}
+
+.crypto-curr-area .card .card-body {
+    padding: 30px 0 !important;
+}
+
+.crypto-curr-area .card .card-body .bitcoin-icon {
+    background-color: var(--white-color) !important;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    width: 25px !important;
+    height: 29px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin-bottom: 15px !important;
+}
+
+.crypto-curr-area .card .card-body .bitcoin-icon i {
+    color: #f7931a !important;
+    font-size: 40px !important;
+}
+
+.crypto-curr-area .card .card-body h3 {
+    color: var(--white-color) !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    margin-bottom: 0 !important;
+}
+
+/*-------------------------------------------------
+   Media Queries CSS
+---------------------------------------------------*/
+
+@media only screen and (min-width: 1400px) {
+    .inv-step-area .inv-step {
+        position: relative !important;
+        width: 29% !important;
+    }
+
+    .inv-step-area .inv-step:first-child {
+        margin-right: auto !important;
+    }
+
+    .inv-step-area .inv-step:last-child {
+        margin-left: auto !important;
+    }
+
+    .inv-step-area .card .card-body {
+        padding: 1rem 0 !important;
+    }
+
+    .inv-step-area .inv-step-card-arrow {
+        position: absolute !important;
+        bottom: 76px !important;
+        right: 0 !important;
+        height: 22px !important;
+        width: 38px !important;
+    }
+
+    .inv-step-area .inv-step-card-arrow img {
+        width: 157px !important;
+    }
+}
+
+@media only screen and (max-width: 1399px) {
+    .inv-step-area .inv-step-card-arrow {
+        display: none !important;
+    }
+
+    .footer-middle.separator-top::after {
+        height: 2px !important;
+        width: auto !important;
+    }
+
+    .copyright-default.separator-top::after {
+        height: 2px !important;
+        width: auto !important;
+    }
+}
+
+@media only screen and (min-width: 1200px) and (max-width: 1299px) {
+    .main-content-area .section-title-wrapper .title {
+        font-size: 50px !important;
+    }
+
+    .main-content-area-2 .section-title-wrapper .title {
+        font-size: 50px !important;
+    }
+
+    .main-content-area-3 .section-title-wrapper .title {
+        font-size: 45px !important;
+    }
+}
+
+@media only screen and (max-width: 1199px) {
+    .help-area .nav .nav-item .nav-link {
+        width: 233px !important;
+        font-size: 16px !important;
+    }
+
+    .pagination-container {
+        display: flex !important;
+        justify-content: center !important;
+        margin-top: 20px !important;
+        margin-right: 0 !important;
+    }
+
+    .contact-form form {
+        padding: 30px !important;
+    }
+
+    .copyright-default .copyright-left {
+        text-align: center !important;
+    }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .navbar .navbar-nav .nav-item:not(:first-child) {
+        margin-left: 18px !important;
+    }
+
+    .navbar .btn-primary {
+        width: auto !important;
+        padding: 0 20px !important;
+    }
+
+    .navbar .btn-outline-primary {
+        width: auto !important;
+        padding: 0 20px !important;
+    }
+
+    .main-area .main-content-area .col-lg-7 {
+        flex: 0 0 auto !important;
+        width: 80% !important;
+    }
+
+    .main-area-2 .main-content-area-2 .col-lg-7 {
+        flex: 0 0 auto !important;
+        width: 80% !important;
+    }
+
+    .main-area .main-content-area {
+        height: 720px !important;
+    }
+
+    .main-area .main-img-area {
+        margin-top: -313px !important;
+    }
+
+    .main-content-area-3 .section-title-wrapper .title {
+        font-size: 30px !important;
+    }
+
+    .breadcrumb-area .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .navbar .navbar-nav {
+        padding-bottom: 20px !important;
+    }
+
+    .navbar .navbar-nav .nav-item:not(:first-child) {
+        margin-left: 0 !important;
+    }
+
+    .navbar .dropdown-menu {
+        margin-left: 0 !important;
+    }
+
+    .exchange-rates-area .exchange-rates-table.table-1 {
+        border-radius: 16px !important;
+        border-right: 0 !important;
+    }
+
+    .exchange-rates-area .exchange-rates-table.table-2 {
+        border-radius: 16px !important;
+    }
+
+    .exchange-rates-table thead th:first-child {
+        border-top-left-radius: 16px !important;
+    }
+
+    .exchange-rates-table thead th:last-child {
+        border-top-right-radius: 16px !important;
+    }
+
+    .help-section-title .title {
+        font-size: 40px !important;
+    }
+
+    .article-section-title .title {
+        font-size: 40px !important;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .main-area .main-content-area {
+        height: 567px !important;
+    }
+
+    .main-content-area .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .main-area .main-img-area {
+        margin-top: -257px !important;
+    }
+
+    .main-content-area-2 .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .main-content-area-3 .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .payment-area .cp-payment-area-item {
+        padding: 40px 30px !important;
+    }
+
+    .faq-area .faq-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .breadcrumb-area .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .crypto-curr-area .crypto-card.card-3 {
+        border-right: 0 !important;
+    }
+
+    .breadcrumb-area .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .crypto-curr-area .crypto-card.card-4 {
+        border-left: 0 !important;
+    }
+
+    .bar-chart {
+        gap: 3px !important;
+    }
+
+    .cry-barnd-area .cry-barnd-section-wrapper .brand-img {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+
+    .about-area .about-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .team-area .team-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .help-section-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .article-section-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .sidebar ul li {
+        font-size: 16px !important;
+    }
+
+    .article-started-title .title {
+        font-size: 28px !important;
+    }
+
+    .article-section-title .title-inner {
+        font-size: 24px !important;
+    }
+
+    .article-detail .article-title {
+        font-size: 20px !important;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .main-area .main-content-area {
+        height: auto !important;
+        padding-bottom: 140px !important;
+    }
+
+    .main-area .main-img-area {
+        margin-top: -133px !important;
+    }
+
+    .main-content-area .section-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .main-content-area .section-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .main-content-area-2 .section-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .main-content-area-2 .section-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .main-content-area-3 .section-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .main-content-area-3 .section-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .payment-area .ec-payment-area-item {
+        padding: 40px 20px !important;
+    }
+
+    .payment-area .section-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .services-area .section-title-wrapper .title {
+        font-size: 40px !important;
+    }
+
+    .crypto-payment-area .section-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .crypto-curr-area .section-title-wrapper .title {
+        font-size: 30px !important;
+    }
+
+    .crypto-curr-area .crypto-card.card-2 {
+        border-right: 0 !important;
+    }
+
+    .crypto-curr-area .crypto-card.card-3 {
+        border-left: 0 !important;
+    }
+
+    .crypto-curr-area .crypto-card.card-4 {
+        border-right: 0 !important;
+    }
+
+    .crypto-curr-area .crypto-card.card-5 {
+        border-left: 0 !important;
+    }
+
+    .faq-area .faq-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .faq-area h4.faq-title {
+        font-size: 16px !important;
+    }
+
+    .faq-area .faq-content p {
+        font-size: inherit !important;
+    }
+
+    .breadcrumb-area .breadcrumb {
+        padding: 33px 0 0 0 !important;
+    }
+
+    .breadcrumb-area .section-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .graph-2 .graph-title-wrapper {
+        justify-content: center !important;
+        gap: 20px !important;
+    }
+
+    .graph-title-wrapper .status-selector {
+        max-width: 100% !important;
+    }
+
+    .bar-chart {
+        width: auto !important;
+        height: 100% !important;
+        gap: 3px !important;
+    }
+
+    .bar {
+        width: 5px !important;
+    }
+
+    .graph-bottom .subtitle-inner {
+        margin: 0 10px !important;
+    }
+
+    .graph-bottom .subtitle-inner span {
+        padding: 0 10px !important;
+    }
+
+    .cry-barnd-area .cry-barnd-section-wrapper .brand-img {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    .cry-barnd-area .cry-barnd-title-wrapper .title {
+        font-size: 30px !important;
+    }
+
+    .invoice-area .invoice-title-wrapper .title {
+        font-size: 30px !important;
+    }
+
+    .invoice-area .invoice-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .invoice-area .invoice-list-wrapper ul li {
+        font-size: 16px !important;
+    }
+
+    .inv-step-area .inv-step-title-wrapper .title {
+        font-size: 30px !important;
+    }
+
+    .about-area .about-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .team-area .team-title-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .help-section-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .article-section-wrapper .title {
+        font-size: 32px !important;
+    }
+
+    .help-topic-card {
+        margin: auto !important;
+    }
+
+    .article-started-title .title {
+        font-size: 24px !important;
+    }
+
+    .article-started-content .article-list li {
+        font-size: 16px !important;
+    }
+
+    .article-section-title .title-inner {
+        font-size: 24px !important;
+    }
+
+    .article-detail .article-title {
+        font-size: 20px !important;
+    }
+
+    .article-detail .article-list li a {
+        font-size: 16px !important;
+    }
+
+    .status-details-inner {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 10px !important;
+    }
+
+    .newslatter-area .ec-newslatter-area-item {
+        padding: 40px 30px !important;
+    }
+
+    .pagination .page-link {
+        width: 33px !important;
+        height: 33px !important;
+        font-size: 13px !important;
+    }
+
+    .pagination .page-item.disabled.dots .page-link {
+        font-size: 23px !important;
+    }
+
+    .newslatter-area .section-title-wrapper .title {
+        font-size: 30px !important;
+    }
+
+    .newslatter-area .section-title-wrapper .stitle {
+        font-size: 16px !important;
+    }
+
+    .footer-top {
+        padding: 40px 0 0 !important;
+    }
+
+    .footer-middle {
+        padding: 40px 0 0 !important;
+    }
+}
+
+@media only screen and (max-width: 575px) {
+    .back-to-top {
+        width: 40px !important;
+        height: 40px !important;
+        line-height: 40px !important;
+    }
+
+    .back-to-top.show {
+        bottom: 10px !important;
+        right: 10px !important;
+    }
+
+    .back-to-top.show:hover {
+        bottom: 10px !important;
+    }
+
+    .contact-form form {
+        margin-top: 30px !important;
+    }
+
+    .copyright-default .copyright-left {
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .copyright-default .copyright-left ul + ul {
+        margin-left: -15px !important;
+    }
+}

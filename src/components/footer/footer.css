@@ -1,0 +1,232 @@
+/*-------------------------------------------------
+   Footer Area CSS
+---------------------------------------------------*/
+.footer-dark a {
+    text-decoration: none !important;
+}
+
+.footer-dark {
+    background-image: url(../../assets/images/bg/Footer.png) !important;
+    background-size: cover !important;
+    overflow: hidden !important;
+}
+
+.footer-top {
+    padding: 80px 0 0 0 !important;
+    position: relative !important;
+}
+
+.footer-widget .logo img {
+    height: 35px !important;
+    width: auto !important;
+}
+
+.footer-middle {
+    padding: 60px 0 20px !important;
+    position: relative !important;
+}
+
+.footer-middle.separator-top::after {
+    position: absolute !important;
+    content: "" !important;
+    background-color: #646464 !important;
+    border-radius: 100px !important;
+    height: 2px !important;
+    width: 1296px !important;
+    left: 0 !important;
+    right: 0 !important;
+    margin: 0 auto !important;
+    top: 0 !important;
+}
+
+.footer-top .footer-widget {
+    margin-bottom: 0 !important;
+}
+
+.footer-widget {
+    margin-bottom: 40px !important;
+}
+
+.footer-widget .widget-title {
+    color: var(--white-color) !important;
+    font-size: 18px !important;
+    font-family: "GilroyMedium";
+    letter-spacing: -0.025em !important;
+    margin-bottom: 20px !important;
+}
+
+.footer-widget .inner ul {
+    padding-left: 0 !important;
+}
+
+.footer-widget .inner ul > li:first-child {
+    margin-top: 0 !important;
+}
+
+.footer-widget .inner ul {
+    list-style: none !important;
+}
+
+.footer-widget .inner ul li {
+    margin-top: 12px !important;
+    margin-bottom: 12px !important;
+}
+
+.footer-widget .inner ul li a {
+    color: #d8d8d8 !important;
+    font-family: "GilroyMedium";
+    font-size: 16px !important;
+    transition: 0.3s !important;
+    position: relative !important;
+}
+
+.footer-widget .inner ul li a:after {
+    content: "" !important;
+    height: 2px !important;
+    width: 0 !important;
+    background-color: #64acff !important;
+    position: absolute !important;
+    bottom: -2px !important;
+    right: 0 !important;
+    opacity: 0 !important;
+    transition: 0.5s !important;
+}
+
+.footer-widget .inner ul li a:hover {
+    color: #64acff !important;
+}
+
+.footer-widget .inner ul li a:hover:after {
+    width: 100% !important;
+    opacity: 1 !important;
+    left: 0 !important;
+}
+
+.footer-widget .support-list-item {
+    margin-bottom: 0 !important;
+}
+
+.footer-widget .support-list-item li {
+    padding-left: 26px !important;
+    position: relative !important;
+}
+
+.footer-widget .support-list-item li a {
+    position: initial !important;
+    font-weight: 400 !important;
+}
+
+.footer-widget .support-list-item li a:after {
+    display: none !important;
+}
+
+.footer-widget .support-list-item li i {
+    padding-right: 5px !important;
+    position: absolute !important;
+    top: 5px !important;
+    left: 0 !important;
+}
+
+.copyright-default {
+    padding: 15px 0 !important;
+}
+
+.copyright-default .quick-link {
+    display: flex !important;
+    margin: -15px !important;
+}
+
+.copyright-default .quick-link li {
+    padding: 15px !important;
+    position: relative !important;
+    list-style-type: none !important;
+    color: var(--white-color) !important;
+    font-family: "GilroyMedium";
+    font-size: 14px !important;
+}
+
+.copyright-default .quick-link li a {
+    color: #64acff !important;
+    font-family: "GilroyMedium";
+    font-size: 14px !important;
+    letter-spacing: -0.025em !important;
+    transition: 0.5s !important;
+    position: relative !important;
+}
+
+.copyright-default .quick-link li a:after {
+    content: "" !important;
+    height: 2px !important;
+    width: 0 !important;
+    background-color: var(--white-color) !important;
+    position: absolute !important;
+    bottom: -2px !important;
+    right: 0 !important;
+    opacity: 0 !important;
+    transition: 0.5s !important;
+}
+
+.copyright-default .quick-link li a:hover {
+    color: var(--white-color) !important;
+}
+
+.copyright-default .quick-link li a:hover:after {
+    width: 100% !important;
+    opacity: 1 !important;
+    left: 0 !important;
+}
+
+.copyright-default .quick-link.payment-icons-bottom {
+    margin: -15px -10px !important;
+}
+
+.copyright-default .quick-link.payment-icons-bottom li {
+    padding: 30px 10px !important;
+}
+
+.copyright-default .quick-link.payment-icons-bottom li::after {
+    display: none !important;
+}
+
+.copyright-default.separator-top {
+    position: relative !important;
+}
+
+.copyright-default.separator-top::after {
+    position: absolute !important;
+    content: "" !important;
+    background-color: #646464 !important;
+    border-radius: 100px !important;
+    height: 2px !important;
+    width: 1296px !important;
+    left: 0 !important;
+    right: 0 !important;
+    margin: 0 auto !important;
+    top: 0 !important;
+}
+
+.copyright-default .copyright-left ul + ul {
+    margin-left: 15px !important;
+}
+
+.copyright-default .copyright-left ul + ul li::after {
+    display: none !important;
+}
+
+@media only screen and (max-width: 1399px) {
+    .inv-step-area .inv-step-card-arrow {
+        display: none !important;
+    }
+
+    .footer-middle.separator-top::after {
+        height: 2px !important;
+        width: auto !important;
+        /* display: none; */
+    }
+
+    .copyright-default.separator-top::after {
+        height: 2px !important;
+        width: auto !important;
+        /* display: none; */
+    }
+}
